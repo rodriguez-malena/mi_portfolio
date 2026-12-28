@@ -1,79 +1,112 @@
 <section id="proyectos" class="max-w-[1440px] mx-auto px-4 md:px-8 py-16">
-    <h2 class="text-4xl md:text-6xl font-extrabold text-center mb-10">Proyectos</h2>
+    <h2 class="text-4xl md:text-6xl font-extrabold text-left mb-10">Proyectos</h2>
+    <div class="flex flex-wrap items-baseline justify-between gap-4 mb-8">
+    <span class="text-sm font-semibold text-rosado">Índice de proyectos</span>
+    <nav aria-label="Índice de proyectos" class="flex flex-wrap gap-4">
+        <a class="text-sm text- semibold text-rosado hover:text-lila transition-colors" href="#Gusto-app">1. Gusto App</a>
+        <a class="text-sm text-rosado text-semibold hover:text-lila transition-colors" href="#Conecta-web">2. Conecta Red</a>
+        <a class="text-sm text-semibold text-rosado hover:text-lila transition-colors" href="#MuniTek">3. MuniTek</a>
+    </nav>
+</div>
 
     <div class="grid md:grid-cols-2 gap-6">
 
-       <!-- Tarjeta ancha: Gusto -->
-<article class="md:col-span-2 grid lg:grid-cols-2 gap-8 p-6 md:p-8 bg-tarjeta border border-borde rounded-3xl">
+        <!-- Gusto -->
+        <article id="Gusto-app" class="md:col-span-2 grid lg:grid-cols-2 gap-8 p-6 md:p-8 bg-tarjeta border border-borde rounded-3xl">
 
-    <!-- Columna izquierda: información -->
-    <div class="flex flex-col items-start gap-4">
-        <span class="text-sm text-rosado">App móvil · Equipo de 4 personas</span>
-        <h3 class="text-2xl font-bold">Gusto</h3>
-        <p class="text-rosado">App Android para restaurantes: reservas, mesas con código QR, pedidos, chat con el mozo, juegos para la espera y factura por mail.</p>
+        <!-- Columna izquierda: información -->
+        <div class="flex flex-col items-start gap-4">
+            <span class="text-sm text-rosado">App móvil - En equipo</span>
+            <h3 class="text-2xl font-bold">Gusto App</h3>
+            <p class="text-rosado">App Android para restaurantes: reservas, mesas con código QR, pedidos, chat con el mozo, juegos para la espera y factura por mail.</p>
 
-        <div>
-            <h4 class="font-semibold mb-2">Qué hice yo</h4>
-            <ul class="list-disc pl-5 text-rosado">
-                <li>Gestión de mesas: alta, código QR, lista de espera y asignación</li>
-                <li>Alta de empleados: backend</li>
-                <li>Reservas, con mails de confirmación y rechazo</li>
-                <li>Pago de la cuenta, con propina por QR</li>
-                <li>Juego de trivia de preguntas</li>
-                <li>Notificaciones y feedback con sonido y vibración</li>
-                <li>Ícono de la app y mejoras visuales en varias pantallas</li>
+            <div>
+                <h4 class="font-semibold mb-2">Mis aportes en el proyecto:</h4>
+                <ul class="list-disc pl-5 text-rosado">
+                    <li>Gestión de mesas: alta, código QR, lista de espera y asignación</li>
+                    <li>Alta de empleados: backend</li>
+                    <li>Reservas, con mails de confirmación y rechazo</li>
+                    <li>Pago de la cuenta, con propina por QR</li>
+                    <li>Juego de trivia de preguntas</li>
+                    <li>Notificaciones y feedback con sonido y vibración</li>
+                    <li>Ícono de la app y mejoras visuales en varias pantallas</li>
+                </ul>
+            </div>
+
+            <p class="font-semibold mb-2">Herramientas y tecnologías</p>
+            <ul class="flex flex-wrap gap-2">
+                <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Angular</li>
+                <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Capacitor</li>
+                <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">NestJS</li>
+                <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Supabase</li>
             </ul>
         </div>
 
-        <ul class="flex flex-wrap gap-2">
-            <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Angular</li>
-            <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Capacitor</li>
-            <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">NestJS</li>
-            <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Supabase</li>
-        </ul>
-    </div>
-
-    <!-- Columna derecha: tres pantallas -->
-    <div class="grid grid-cols-4 gap-4">
-        <img src="gusto-mesa.jpeg" alt="Menú de opciones de la mesa" class="w-full aspect-[9/20] object-cover rounded-xl">
-        <img src="alta-mesa.jpeg" alt="Alta de mesas" class="w-full aspect-[9/20] object-cover rounded-xl">
-        <img src="asignar-mesa.jpeg" alt="Pantalla de espera para mesa" class="w-full aspect-[9/20] object-cover rounded-xl">
-        <img src="gusto-trivia.jpeg" alt="Juego de trivia" class="w-full aspect-[9/20] object-cover rounded-xl">
-    </div>
-</article>
-
-        <!-- Tarjeta chica: Sala de Juegos -->
-        <article class="flex flex-col gap-4 p-4 bg-tarjeta border border-borde rounded-3xl">
-            <div class="relative">
-                <img src="red-social.png" alt="Perfil de usuario de Conecta en computadora" class="w-full aspect-video object-cover object-left rounded-2xl">
-                <img src="conecta-celular.png" alt="Publicaciones de Conecta en celular" class="absolute bottom-3 right-4 h-[85%] rounded-xl border-4 border-ciruela shadow-lg">
-                <span class="absolute bottom-3 left-3 px-3 py-1 text-xs bg-ciruela text-rosado border border-borde rounded-full">Web App</span>
-            </div>
-            <h3 class="text-xl font-bold">Conecta - Red Social</h3>
-            <p class="text-rosado">Red social con publicaciones, comentarios, perfiles y panel de administración con estadísticas.</p>
-            <div class="flex items-center justify-between mt-auto pt-4 border-t border-borde">
-                <span class="text-sm text-rosado">Angular · TypeScript · NestJS · MongoDB</span>
-                <a href="https://github.com/rodriguez-malena/PrograIV-TP2-RedSocial" target="_blank" rel="noopener" aria-label="Ver Conecta en GitHub" class="inline-flex items-center justify-center size-10 shrink-0 rounded-full bg-violeta-oscuro hover:bg-ciruela transition-colors">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
-                </a>
+        <!-- Columna derecha: tres pantallas -->
+            <div class="grid grid-cols-4 gap-4">
+                <img src="gusto-mesa.jpeg" alt="Menú de opciones de la mesa" class="w-full aspect-[9/20] object-cover rounded-xl">
+                <img src="alta-mesa.jpeg" alt="Alta de mesas" class="w-full aspect-[9/20] object-cover rounded-xl">
+                <img src="asignar-mesa.jpeg" alt="Pantalla de espera para mesa" class="w-full aspect-[9/20] object-cover rounded-xl">
+                <img src="gusto-trivia.jpeg" alt="Juego de trivia" class="w-full aspect-[9/20] object-cover rounded-xl">
             </div>
         </article>
 
-        <!-- Tarjeta chica: MuniTek -->
-        <article class="flex flex-col gap-4 p-4 bg-tarjeta border border-borde rounded-3xl">
-            <div class="relative">
-                <img src="munitek.png" alt="Pantalla principal de MuniTek" class="w-full aspect-video object-cover object-top rounded-2xl">
+            <!-- Tarjeta chica: Conecta-->
+            <article id="Conecta-web" class="flex flex-col gap-4 p-4 bg-tarjeta border border-borde rounded-3xl">
+                <span class="text-sm text-rosado">Página web</span>
+
+                <div class="relative">
+                    <img src="perfil-conecta.png" alt="Perfil de usuario de Conecta en computadora" class="w-full aspect-[9/4] object-cover rounded-2xl">
+                    <img src="inicio-conecta.png" alt="Pantalla de inicio de Conecta en celular" class="absolute bottom-3 left-4 h-[85%] rounded-xl border-4 border-ciruela shadow-lg">
+                    <img src="conecta-celular.png" alt="Publicaciones de Conecta en celular" class="absolute bottom-3 right-4 h-[85%] rounded-xl border-4 border-ciruela shadow-lg">
+                </div>
+                <div class="flex items-center justify-between gap-3">
+                    <h3 class="text-xl font-bold">Conecta - Red Social</h3>
+                    <span class="shrink-0 px-3 py-1 text-xs bg-ciruela text-rosado border border-borde rounded-full">Web App</span>
+                </div>
+                <p class="text-rosado">Red social con publicaciones, comentarios, perfiles y panel de administración con estadísticas.</p>
+                <p class="font-semibold">Herramientas y tecnologías</p>
+                <ul class="flex flex-wrap gap-2">
+                    <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Angular</li>
+                    <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">TypeScript</li>
+                    <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">NestJS</li>
+                    <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">MongoDB</li>
+                </ul>
+                <div class="flex flex-wrap gap-3 mt-auto pt-4 border-t border-borde">
+                    <a href="https://angular-tawny-kappa.vercel.app/bienvenida" target="_blank" rel="noopener" aria-label="Ver demo de Conecta" class="inline-flex items-center gap-2 px-5 py-2 rounded-full font-semibold bg-lila text-ciruela hover:bg-rosado transition-colors">
+                        Ver demo
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </a>
+                    <a href="https://github.com/rodriguez-malena/PrograIV-TP2-RedSocial" target="_blank" rel="noopener" aria-label="Ver repositorio de Conecta" class="inline-flex items-center gap-2 px-5 py-2 rounded-full font-semibold bg-violeta-oscuro text-claro hover:bg-ciruela transition-colors">
+                        Ver repositorio
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Tarjeta chica: MuniTek -->
+            <article id="MuniTek" class="flex flex-col gap-4 p-4 bg-tarjeta border border-borde rounded-3xl">
+                <span class="text-sm text-rosado">Página web - En equipo</span>
+                <div class="relative">
+                    <img src="muniTek-inicio.png" alt="Pantalla principal de MuniTek" class="w-full aspect-[9/4] object-cover object-top rounded-2xl">
+                </div>
+                <h3 class="text-xl font-bold">MuniTek</h3>
+                <p class="text-rosado">Gestor de turnos municipales, <span class="font-extrabold text-amarillo">en desarrollo</span>.</p>
                 <span class="absolute top-3 right-3 px-3 py-1 text-xs bg-ciruela text-rosado border border-borde rounded-full">En equipo</span>
-            </div>
-            <h3 class="text-xl font-bold">MuniTek</h3>
-            <p class="text-rosado">Gestor de turnos municipales, en desarrollo. Participo en el diseño de la pantalla principal.</p>
-            <div class="flex items-center justify-between mt-auto pt-4 border-t border-borde">
-                <span class="text-sm text-rosado">HTML · CSS · JavaScript · Node.js</span>
-                <a href="https://github.com/Vladi1221/MuniTekv2" target="_blank" rel="noopener" aria-label="Ver MuniTek en GitHub" class="inline-flex items-center justify-center size-10 shrink-0 rounded-full bg-violeta-oscuro hover:bg-ciruela transition-colors">
+                <p class="font-semibold">Herramientas y tecnologías</p>
+                    <ul class="flex flex-wrap gap-2">
+                        <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">HTML</li>
+                        <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">CSS</li>
+                        <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">JavaScript</li>
+                        <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Node.js</li>
+                    </ul>
+                <div class="flex flex-wrap gap-3 mt-auto pt-4 border-t border-borde">
+                <a href="https://github.com/Vladi1221/MuniTekv2" target="_blank" rel="noopener" aria-label="Ver repositorio de MuniTek" class="inline-flex items-center gap-2 px-5 py-2 rounded-full font-semibold bg-violeta-oscuro text-claro hover:bg-ciruela transition-colors">
+                    Ver repositorio
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
                 </a>
             </div>
-        </article>
+            </article>
 
     </div>
 </section>
