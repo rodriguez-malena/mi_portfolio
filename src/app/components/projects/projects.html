@@ -1,30 +1,79 @@
-<section id="proyectos">
-    <h2 class="text-4xl md:text-6xl font-extrabold text-claro text-center mb-10">Proyectos</h2>
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <div class="bg-violeta-claro rounded-lg overflow-hidden shadow-lg">
-            <img src="assets/proyecto1.png" alt="Proyecto 1" class="w-full h-48 object-cover">
-            <div class="p-4">
-                <h3 class="text-xl font-semibold text-claro mb-2">Proyecto 1</h3>
-                <p class="text-claro">Descripción breve del proyecto 1.</p>
-            </div>
+<section id="proyectos" class="max-w-[1440px] mx-auto px-4 md:px-8 py-16">
+    <h2 class="text-4xl md:text-6xl font-extrabold text-center mb-10">Proyectos</h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+
+       <!-- Tarjeta ancha: Gusto -->
+<article class="md:col-span-2 grid lg:grid-cols-2 gap-8 p-6 md:p-8 bg-tarjeta border border-borde rounded-3xl">
+
+    <!-- Columna izquierda: información -->
+    <div class="flex flex-col items-start gap-4">
+        <span class="text-sm text-rosado">App móvil · Equipo de 4 personas</span>
+        <h3 class="text-2xl font-bold">Gusto</h3>
+        <p class="text-rosado">App Android para restaurantes: reservas, mesas con código QR, pedidos, chat con el mozo, juegos para la espera y factura por mail.</p>
+
+        <div>
+            <h4 class="font-semibold mb-2">Qué hice yo</h4>
+            <ul class="list-disc pl-5 text-rosado">
+                <li>Gestión de mesas: alta, código QR, lista de espera y asignación</li>
+                <li>Alta de empleados: backend</li>
+                <li>Reservas, con mails de confirmación y rechazo</li>
+                <li>Pago de la cuenta, con propina por QR</li>
+                <li>Juego de trivia de preguntas</li>
+                <li>Notificaciones y feedback con sonido y vibración</li>
+                <li>Ícono de la app y mejoras visuales en varias pantallas</li>
+            </ul>
         </div>
 
-        <div class="bg-violeta-claro rounded-lg overflow-hidden shadow-lg">
-            <img src="assets/proyecto2.png" alt="Proyecto 2" class="w-full h-48 object-cover">
-            <div class="p-4">
-                <h3 class="text-xl font-semibold text-claro mb-2">Proyecto 2</h3>
-                <p class="text-claro">Descripción breve del proyecto 2</p>
-            </div>
-        </div>
+        <ul class="flex flex-wrap gap-2">
+            <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Angular</li>
+            <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Capacitor</li>
+            <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">NestJS</li>
+            <li class="px-3 py-1 text-sm bg-ciruela border border-borde rounded-full">Supabase</li>
+        </ul>
+    </div>
 
-        <div class="bg-violeta-claro rounded-lg overflow-hidden shadow-lg">
-            <img src="assets/proyecto3.png" alt="Proyecto 3" class="w-full h-48 object-cover">
-            <div class="p-4">
-                <h3 class="text-xl font-semibold text-claro mb-2">Proyecto 3</h3>
-                <p class="text-claro">Descripción breve del proyecto 3.</p>
+    <!-- Columna derecha: tres pantallas -->
+    <div class="grid grid-cols-4 gap-4">
+        <img src="gusto-mesa.jpeg" alt="Menú de opciones de la mesa" class="w-full aspect-[9/20] object-cover rounded-xl">
+        <img src="alta-mesa.jpeg" alt="Alta de mesas" class="w-full aspect-[9/20] object-cover rounded-xl">
+        <img src="asignar-mesa.jpeg" alt="Pantalla de espera para mesa" class="w-full aspect-[9/20] object-cover rounded-xl">
+        <img src="gusto-trivia.jpeg" alt="Juego de trivia" class="w-full aspect-[9/20] object-cover rounded-xl">
+    </div>
+</article>
+
+        <!-- Tarjeta chica: Sala de Juegos -->
+        <article class="flex flex-col gap-4 p-4 bg-tarjeta border border-borde rounded-3xl">
+            <div class="relative">
+                <img src="red-social.png" alt="Perfil de usuario de Conecta en computadora" class="w-full aspect-video object-cover object-left rounded-2xl">
+                <img src="conecta-celular.png" alt="Publicaciones de Conecta en celular" class="absolute bottom-3 right-4 h-[85%] rounded-xl border-4 border-ciruela shadow-lg">
+                <span class="absolute bottom-3 left-3 px-3 py-1 text-xs bg-ciruela text-rosado border border-borde rounded-full">Web App</span>
             </div>
-        </div>
+            <h3 class="text-xl font-bold">Conecta - Red Social</h3>
+            <p class="text-rosado">Red social con publicaciones, comentarios, perfiles y panel de administración con estadísticas.</p>
+            <div class="flex items-center justify-between mt-auto pt-4 border-t border-borde">
+                <span class="text-sm text-rosado">Angular · TypeScript · NestJS · MongoDB</span>
+                <a href="https://github.com/rodriguez-malena/PrograIV-TP2-RedSocial" target="_blank" rel="noopener" aria-label="Ver Conecta en GitHub" class="inline-flex items-center justify-center size-10 shrink-0 rounded-full bg-violeta-oscuro hover:bg-ciruela transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
+            </div>
+        </article>
+
+        <!-- Tarjeta chica: MuniTek -->
+        <article class="flex flex-col gap-4 p-4 bg-tarjeta border border-borde rounded-3xl">
+            <div class="relative">
+                <img src="munitek.png" alt="Pantalla principal de MuniTek" class="w-full aspect-video object-cover object-top rounded-2xl">
+                <span class="absolute top-3 right-3 px-3 py-1 text-xs bg-ciruela text-rosado border border-borde rounded-full">En equipo</span>
+            </div>
+            <h3 class="text-xl font-bold">MuniTek</h3>
+            <p class="text-rosado">Gestor de turnos municipales, en desarrollo. Participo en el diseño de la pantalla principal.</p>
+            <div class="flex items-center justify-between mt-auto pt-4 border-t border-borde">
+                <span class="text-sm text-rosado">HTML · CSS · JavaScript · Node.js</span>
+                <a href="https://github.com/Vladi1221/MuniTekv2" target="_blank" rel="noopener" aria-label="Ver MuniTek en GitHub" class="inline-flex items-center justify-center size-10 shrink-0 rounded-full bg-violeta-oscuro hover:bg-ciruela transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="size-4"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                </a>
+            </div>
+        </article>
 
     </div>
-        
 </section>
